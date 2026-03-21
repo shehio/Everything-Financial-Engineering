@@ -17,7 +17,7 @@
 - [Yield Curve](https://en.wikipedia.org/wiki/Yield_curve)
 - [Libor Rate](https://en.wikipedia.org/wiki/Libor)
 ### Returns models
-- [Modern Portfolio Theorem](https://en.wikipedia.org/wiki/Modern_portfolio_theory)
+- [Modern Portfolio Theory](https://en.wikipedia.org/wiki/Modern_portfolio_theory)
 - [CAPM](https://en.wikipedia.org/wiki/Capital_asset_pricing_model)
 - [Arbitrage Pricing Theory](https://en.wikipedia.org/wiki/Arbitrage_pricing_theory)
 - [Fama French Model](https://en.wikipedia.org/wiki/Fama%E2%80%93French_three-factor_model)
