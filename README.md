@@ -160,7 +160,7 @@
 ### [Regression](https://github.com/shehio/Everything-Financial-Engineering#Regression)
 ### [Reinforcement Learning](https://en.wikipedia.org/wiki/Reinforcement_learning)
 - [Markov Decision Process](https://en.wikipedia.org/wiki/Markov_decision_process)
-- [Apprenticeship Learning](kipedia.org/wiki/Apprenticeship_learning)
+- [Apprenticeship Learning](https://en.wikipedia.org/wiki/Apprenticeship_learning)
 
 ## Miscellaneous
 - [Expectation Maximization](https://en.wikipedia.org/wiki/Expectation%E2%80%93maximization_algorithm)
