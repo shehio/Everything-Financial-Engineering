@@ -78,7 +78,7 @@
 - [Binomial Option Pricing Model](https://en.wikipedia.org/wiki/Binomial_options_pricing_model)
 - [Black Scholes](https://en.wikipedia.org/wiki/Black%E2%80%93Scholes_model)
 - [Greeks](https://en.wikipedia.org/wiki/Greeks_(finance))
-- [Arbitrage](https://en.wikipedia.org/wiki/Statistical_arbitrage)
+- [Arbitrage](https://en.wikipedia.org/wiki/Arbitrage)
 
 ## [Trading](https://en.wikipedia.org/wiki/Trading_strategy)
 ### [Market](https://en.wikipedia.org/wiki/Financial_market)
