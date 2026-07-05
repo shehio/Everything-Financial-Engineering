@@ -102,7 +102,7 @@
 ### Testing Strategies
 - [Back Testing](https://en.wikipedia.org/wiki/Backtesting)
 ### Execution
-- [Optimal Execution by Almgren-Chriss](https://www.math.nyu.edu/faculty/chriss/optliq_f.pdf)
+- [Optimal Execution by Almgren-Chriss](https://web.archive.org/web/20151202195231/http://www.math.nyu.edu/faculty/chriss/optliq_f.pdf)
 
 ## [Monte Carlo simulation](https://en.wikipedia.org/wiki/Monte_Carlo_method)
 - [Law of Large Numbers](https://en.wikipedia.org/wiki/Law_of_large_numbers)
@@ -157,7 +157,7 @@
 ### [Unsupervised Learning](https://en.wikipedia.org/wiki/Unsupervised_learning)
 - [K-Means](https://en.wikipedia.org/wiki/K-means_clustering)
 - [K-Medoids](https://en.wikipedia.org/wiki/K-medoids)
-### [Regression](https://github.com/shehio/Everything-Financial-Engineering#Regression)
+### [Regression](#regression)
 ### [Reinforcement Learning](https://en.wikipedia.org/wiki/Reinforcement_learning)
 - [Markov Decision Process](https://en.wikipedia.org/wiki/Markov_decision_process)
 - [Apprenticeship Learning](https://en.wikipedia.org/wiki/Apprenticeship_learning)
