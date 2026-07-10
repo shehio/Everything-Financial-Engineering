@@ -1,5 +1,16 @@
 # [Everything Financial Engineering](https://en.wikipedia.org/wiki/Mathematical_finance)
 
+## Table of Contents
+- [Finance and Economics](#finance-and-economics)
+- [Statistics and Econometrics](#statistics-and-econometrics)
+- [Pricing](#pricing)
+- [Trading](#trading)
+- [Monte Carlo simulation](#monte-carlo-simulation)
+- [Optimization](#optimization)
+- [Game Theory](#game-theory)
+- [Machine Learning](#machine-learning)
+- [Miscellaneous](#miscellaneous)
+
 ## Finance and Economics
 ### Investor
 - [St. Petersburg Paradox](https://en.wikipedia.org/wiki/St._Petersburg_paradox)
@@ -58,7 +69,7 @@
 - [Principal Component Analysis](https://en.wikipedia.org/wiki/Principal_component_analysis)
 
 ## Pricing
-#### Portfolios
+### Portfolios
 - [Self-financing Portfolios](https://en.wikipedia.org/wiki/Self-financing_portfolio)
 - [Replicating Portfolios](https://en.wikipedia.org/wiki/Replicating_portfolio)
 - [Complete Markets](https://en.wikipedia.org/wiki/Complete_market)
@@ -102,7 +113,7 @@
 ### Testing Strategies
 - [Back Testing](https://en.wikipedia.org/wiki/Backtesting)
 ### Execution
-- [Optimal Execution by Almgren-Chriss](https://www.math.nyu.edu/faculty/chriss/optliq_f.pdf)
+- [Optimal Execution by Almgren-Chriss](https://web.archive.org/web/20151202195231/http://www.math.nyu.edu/faculty/chriss/optliq_f.pdf)
 
 ## [Monte Carlo simulation](https://en.wikipedia.org/wiki/Monte_Carlo_method)
 - [Law of Large Numbers](https://en.wikipedia.org/wiki/Law_of_large_numbers)
@@ -157,7 +168,7 @@
 ### [Unsupervised Learning](https://en.wikipedia.org/wiki/Unsupervised_learning)
 - [K-Means](https://en.wikipedia.org/wiki/K-means_clustering)
 - [K-Medoids](https://en.wikipedia.org/wiki/K-medoids)
-### [Regression](https://github.com/shehio/Everything-Financial-Engineering#Regression)
+### [Regression](#regression)
 ### [Reinforcement Learning](https://en.wikipedia.org/wiki/Reinforcement_learning)
 - [Markov Decision Process](https://en.wikipedia.org/wiki/Markov_decision_process)
 - [Apprenticeship Learning](https://en.wikipedia.org/wiki/Apprenticeship_learning)
