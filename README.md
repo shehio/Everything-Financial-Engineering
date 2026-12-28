@@ -26,7 +26,7 @@
 - [Efficient Market Hypothesis](https://en.wikipedia.org/wiki/Efficient-market_hypothesis)
 - [Bond Market](https://en.wikipedia.org/wiki/Bond_market)
 - [Yield Curve](https://en.wikipedia.org/wiki/Yield_curve)
-- [Libor Rate](https://en.wikipedia.org/wiki/Libor)
+- [SOFR](https://en.wikipedia.org/wiki/SOFR), the US dollar risk-free reference rate that replaced [Libor](https://en.wikipedia.org/wiki/Libor) in 2023
 ### Returns models
 - [Modern Portfolio Theory](https://en.wikipedia.org/wiki/Modern_portfolio_theory)
 - [CAPM](https://en.wikipedia.org/wiki/Capital_asset_pricing_model)
@@ -96,7 +96,7 @@
 - [Bid Ask Spread](https://en.wikipedia.org/wiki/Bid%E2%80%93ask_spread)
 - [Slippage](https://en.wikipedia.org/wiki/Slippage_(finance))
 ### [Stochastic Optimal Control](https://en.wikipedia.org/wiki/Stochastic_control)
-- [Stochastic Optimal Control](https://en.wikipedia.org/wiki/Optimal_control)
+- [Optimal Control](https://en.wikipedia.org/wiki/Optimal_control)
 - [HJB equation](https://en.wikipedia.org/wiki/Hamilton%E2%80%93Jacobi%E2%80%93Bellman_equation)
 - [Bellman Equation](https://en.wikipedia.org/wiki/Bellman_equation)
 ### Strategies
